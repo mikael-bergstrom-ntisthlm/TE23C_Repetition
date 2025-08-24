@@ -1,0 +1,15 @@
+- Custom namn
+- Mer rättvist
+- Olika moves
+- Minska RNG
+- Förhindra negativa HP
+- Skriva ut skadan
+- Olika banor
+- Olika klasser/vapen
+- Levels & XP
+- Pengar & butik
+- Flera strider (starta om)
+- Loot boxes
+- Slump vem som börjar
+- Inte få slå om man har slut på hp
+- Debuffs (stun, förgiftning)
